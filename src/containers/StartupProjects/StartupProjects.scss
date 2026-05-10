@@ -3,7 +3,8 @@
 .card-image {
   max-width: 100%;
   height: auto;
-  width: 250px;
+  width: 100%;
+  object-fit: contain;
 }
 .card-title {
   color: $titleColor;
@@ -14,14 +15,16 @@
 }
 .card-subtitle {
   color: $cardSubtitle;
-  font-size: 17px;
-  line-height: 1.5rem;
+  font-size: 16px;
+  line-height: 1.6rem;
+  white-space: pre-line;
+  margin-top: 5px;
 }
 .project-card {
   display: flex;
   flex-direction: column;
   background-color: $lightBackground2;
-  padding: 1.5rem;
+  padding: 1rem;
   border-radius: 10px;
   border: 1px solid $lightBorder1;
   justify-content: center;
@@ -41,7 +44,8 @@
 }
 
 .project-detail {
-  text-align: center;
+  text-align: left;
+  padding: 0 1rem;
 }
 .project-card-light:hover {
   box-shadow: $lightBoxShadowDark 0px 20px 30px -10px;
@@ -51,8 +55,7 @@
 }
 .project-image {
   position: relative;
-  height: 250px;
-  overflow: hidden;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -60,7 +63,7 @@
 
 .projects-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 1rem 1rem;
 }
 

@@ -53,14 +53,21 @@ export default function Contact() {
             </div>
           </div>
           <div className="contact-image-div">
-            {illustration.animated ? (
-              <DisplayLottie animationData={email} />
-            ) : (
-              <img
-                alt="Man working"
-                src={require("../../assets/images/contactMailDark.svg")}
-              ></img>
-            )}
+            <img
+              alt="Yashwanth"
+              src={require("../../assets/images/yashwanth_contact.jpeg")}
+              style={{
+                borderRadius: "50%",
+                width: "300px",
+                height: "300px",
+                objectFit: "contain",
+                backgroundColor: "#171c28",
+                border: "5px solid #007bff",
+                boxShadow: "0px 10px 30px rgba(0, 123, 255, 0.3)",
+                margin: "20px auto",
+                display: "block"
+              }}
+            ></img>
           </div>
         </div>
       </div>

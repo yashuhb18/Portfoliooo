@@ -2,15 +2,15 @@
 
 .main {
   width: 90%;
-  padding: 20px 10px;
+  padding: 10px 10px;
   margin: 0px auto;
-  margin-top: 4rem;
+  margin-top: 2rem;
 }
 .greet-main {
   width: 90%;
-  padding: 20px 10px;
+  padding: 10px 10px;
   margin: 0px auto;
-  margin-top: 2rem;
+  margin-top: 1rem;
 }
 
 .greeting-main {
@@ -27,7 +27,7 @@
 
 .greeting-main > * {
   flex: 1;
-  margin-bottom: 30px;
+  margin-bottom: 10px;
 }
 
 .empty-div {
@@ -36,7 +36,7 @@
 
 .button-greeting-div {
   display: flex;
-  margin-top: 40px;
+  margin-top: 20px;
 }
 .download-link-button {
   text-decoration: none;
